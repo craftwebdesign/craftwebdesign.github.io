@@ -1,0 +1,329 @@
+/* =========================================================
+   CV pages (cv.html / cv-ar.html)
+   Same palette, cards and shapes as style.css, with the
+   extra pieces the CV needs: hero, download bar, skill rows.
+   ========================================================= */
+
+.cv-hero {
+    padding: 70px 10% 55px;
+    text-align: center;
+}
+
+.cv-hero h1 {
+    font-size: 46px;
+    line-height: 1.15;
+    margin-bottom: 6px;
+}
+
+.cv-hero h1 span {
+    color: #a78bfa;
+}
+
+.cv-hero h2 {
+    font-size: 21px;
+    font-weight: normal;
+    color: #dddddd;
+    margin-bottom: 20px;
+}
+
+.cv-contact-line {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+    color: #b8b8c8;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.cv-contact-line a {
+    color: #c4b5fd;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.cv-contact-line a:hover {
+    color: #ffffff;
+    border-bottom-color: #a78bfa;
+}
+
+.cv-downloads {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.cv-download-note {
+    margin-top: 14px;
+    color: #8b8ba7;
+    font-size: 13px;
+}
+
+/* ---- Section wrapper with alternating background ---- */
+
+.cv-block {
+    padding: 70px 10%;
+}
+
+.cv-block--alt {
+    background: #111120;
+}
+
+.cv-block .section-description {
+    margin-bottom: 34px;
+}
+
+/* ---- Skills: label + description rows ---- */
+
+.cv-skills {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 14px;
+}
+
+.cv-skill {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 8px 20px;
+    background: #19192b;
+    border: 1px solid #34304c;
+    border-radius: 12px;
+    padding: 16px 22px;
+}
+
+.cv-skill dt {
+    color: #c4b5fd;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.cv-skill dd {
+    margin: 0;
+    color: #dddddd;
+    font-size: 15px;
+}
+
+/* ---- Projects ---- */
+
+.cv-projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.cv-project {
+    display: flex;
+    flex-direction: column;
+    background: #19192b;
+    border: 1px solid #34304c;
+    border-radius: 15px;
+    padding: 26px;
+    transition: 0.3s;
+}
+
+.cv-project:hover {
+    border-color: #a78bfa;
+    transform: translateY(-5px);
+}
+
+.cv-project h3 {
+    color: #c4b5fd;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.cv-role {
+    display: block;
+    color: #a78bfa;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.cv-project p {
+    color: #b8b8c8;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.cv-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.cv-tag {
+    border: 1px solid #34304c;
+    color: #c4b5fd;
+    border-radius: 999px;
+    padding: 3px 11px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.cv-project-links {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+}
+
+.cv-project .project-link {
+    margin-top: 0;
+}
+
+/* ---- Two columns: education + courses ---- */
+
+.cv-two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.cv-subtitle {
+    color: #c4b5fd;
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.cv-list {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+}
+
+.cv-list li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: #19192b;
+    border: 1px solid #34304c;
+    border-radius: 12px;
+    padding: 15px 20px;
+    color: #dddddd;
+    font-size: 15px;
+}
+
+.cv-list li::before {
+    content: "";
+    flex: 0 0 auto;
+    width: 8px;
+    height: 8px;
+    margin-top: 9px;
+    border-radius: 50%;
+    background: #a78bfa;
+}
+
+.cv-list strong {
+    color: #c4b5fd;
+}
+
+.cv-list .cv-list-note {
+    display: block;
+    color: #a78bfa;
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+/* ---- Languages ---- */
+
+.cv-langs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.cv-lang {
+    flex: 1 1 220px;
+    max-width: 300px;
+    text-align: center;
+    background: #19192b;
+    border: 1px solid #34304c;
+    border-radius: 12px;
+    padding: 22px 18px;
+}
+
+.cv-lang h3 {
+    color: #c4b5fd;
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.cv-lang p {
+    color: #b8b8c8;
+    font-size: 14px;
+}
+
+/* ---- Bottom actions ---- */
+
+.cv-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 34px;
+}
+
+/* ---- Phone ---- */
+
+@media (max-width: 800px) {
+
+    .cv-projects,
+    .cv-two-col {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-skill {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .cv-hero {
+        padding: 50px 7% 40px;
+    }
+
+    .cv-hero h1 {
+        font-size: 34px;
+    }
+
+    .cv-hero h2 {
+        font-size: 18px;
+    }
+
+    .cv-block {
+        padding: 55px 7%;
+    }
+
+    .cv-contact-line {
+        font-size: 13px;
+        gap: 6px 16px;
+    }
+
+    .cv-downloads .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cv-project:hover {
+        transform: none;
+    }
+
+}
